@@ -1,0 +1,161 @@
+@media screen and (min-width:479px){
+    main{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-areas: 
+        "how-to how-to"
+        "three-D three-D" 
+        "keyboard game-ourpasion"
+        "IMAC Apple"
+        "connect-with-twitter icloud"
+        "best-choice icloud"
+        "popular popular"
+        "TV TV"
+        ;
+    }
+
+
+.how-to{
+    text-align: center;
+    padding: 50px;
+}
+
+
+.three-D{
+    padding-top: 50px;
+}
+
+.three-D-Double{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 90px;
+}
+
+
+
+.three-D-Image{
+    padding: 0;
+    width: 100%;
+
+} 
+
+
+    .best-choice-div img{
+   
+        left: -25px;
+        bottom: -109px;
+    }
+
+    .best-choice-div h3{
+        padding-top: 60px;
+    }
+
+    .IMAC-div{
+        padding-top: 150px;
+    }
+
+    .IMAC-text {
+        padding: 80px 50px;
+    }
+
+    .IMAC-div img{
+        position: absolute;
+        width: 450px;
+        bottom: 0;
+        right: 35%;
+    }
+    
+
+    .Apple-div{
+        padding: 80px 100px 0 0;
+    }
+
+
+    .popular{
+        padding: 30px 0 50px;
+    }
+    .TV-div{
+        display: flex;
+        flex-direction: row;
+   
+    }
+    .TV-div img{
+        width: 271px;
+        position: relative;
+        left: -100px;
+    
+    }
+    
+.TV-div h3{
+    width: 34%;
+    text-align:start;
+}
+
+}
+@media screen and (min-width:991px){
+    main{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        grid-template-areas: 
+        "three-D three-D how-to how-to"
+        "three-D three-D how-to how-to"
+        "keyboard IMAC Apple icloud"
+        "keyboard IMAC Apple icloud"
+        "game-ourpasion best-choice best-choice icloud"
+        "game-ourpasion best-choice best-choice icloud"
+        "connect-with-twitter popular TV TV"
+        ;
+    }
+    .how-to{
+        padding: 0px 0;
+    }
+
+    .three-D{
+        padding-top: 0px;
+    }
+    .how-to{
+        padding: 0;
+    }
+    .how-to-div{
+        text-align: center;
+        padding: 0px 120px 0;
+    
+    }
+
+    .three-D-Double{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding-right: 90px;
+    }
+
+    .three-D-Image{
+        padding-top: 60px;
+        width: 100%;
+    }   
+
+    .best-choice-div img{
+        width: 90%;
+        left: -50px;
+        bottom: 0px;   
+    }
+
+
+    .IMAC-div{
+        padding-top: 0px;
+    }
+
+    .IMAC-text {
+        padding: 80px 100px;
+    }
+
+    .popular{
+        padding: 0px 0 0px;
+    }
+
+}
